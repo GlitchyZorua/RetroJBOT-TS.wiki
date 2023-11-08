@@ -1,4 +1,4 @@
-# Argument Symbols, What they mean.
+# Argument Symbols
 
 # `<text>`
 
