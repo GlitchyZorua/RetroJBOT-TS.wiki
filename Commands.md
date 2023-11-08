@@ -2,7 +2,7 @@
 
 # Prefix
 
-In older versions of RetroJBOT, the command was `j.`, but when the rewrite rat came out, it is now using Slash Commands (`/`).
+In older versions of RetroJBOT, the command was `j.`, but when the rewrite came out, it is now using Slash Commands (`/`).
 
 # Commands
 
@@ -12,11 +12,47 @@ Leads you to this page.
 ## `/binarytotext`
 Turns binary into text.
 
+Argument: `/binarytotext <binary>
+
 ## `/about`
 Stuff about the bot itself
 
 ## `/dice`
 Rolls the dice, by default it picks a number through 1-6
 
+Argument: `/dice [number]`
+
 ## `/ping`
 Shows the ms
+
+## `/calc`
+Calculate a simple math problem
+
+Argument: `/calc <expression>`
+## `/8ball`
+Shake the magic 8ball!
+
+Argument: `/8ball [question]`
+
+## `/feedback`
+Send feedback, but now it just leads to the bots github... for now.
+
+## `/uselessweb`
+Posts a link to a useless website.
+
+## `/time`
+Shows the time in PST.
+
+## `/date`
+Shows the date in PST.
+
+## `/uptime`
+Shows how long this bot was up for.
+
+## `/invite`
+Invite for the bot and invite to the support server.
+
+## `/cards`
+Picks a random playing card.
+
+## More commands coming soon.
