@@ -12,7 +12,7 @@ Leads you to this page.
 ## `/binarytotext`
 Turns binary into text.
 
-Argument: `/binarytotext <binary>
+Argument: `/binarytotext <binary>`
 
 ## `/about`
 Stuff about the bot itself
