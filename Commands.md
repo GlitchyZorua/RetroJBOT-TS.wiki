@@ -63,4 +63,10 @@ Picks a random playing card.
 ## `/donut`
 A decade old joke, requested to be brought back from the dead.
 
+## `/69ball`
+ask the funny ball
+
+## `/coinflip`
+flip a coin.
+
 ## More commands coming soon.
