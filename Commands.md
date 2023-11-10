@@ -60,4 +60,7 @@ Invite for the bot and invite to the support server.
 ## `/cards`
 Picks a random playing card.
 
+## `/donut`
+A decade old joke, requested to be brought back from the dead.
+
 ## More commands coming soon.
