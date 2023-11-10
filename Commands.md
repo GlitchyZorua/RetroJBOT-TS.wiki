@@ -29,6 +29,11 @@ Shows the ms
 Calculate a simple math problem
 
 Argument: `/calc <expression>`
+
+You can also use words (like `one plus one`) instead of symbols/numbers (like `1+1`)
+
+Note that it is experimental!
+
 ## `/8ball`
 Shake the magic 8ball!
 
