@@ -69,4 +69,14 @@ ask the funny ball
 ## `/coinflip`
 flip a coin.
 
+## `/cook`
+another decade old joke 
+
+Cook anything
+
+Argument: `/cook <thing>`
+
+## `/manifesto`
+Windows 93 Manifesto
+
 ## More commands coming soon.
