@@ -12,8 +12,6 @@ Leads you to this page.
 ## `/binarytotext`
 Turns binary into text.
 
-Argument: `/binarytotext <binary>`
-
 ## `/about`
 Stuff about the bot itself
 
@@ -37,7 +35,6 @@ Note that it is experimental!
 ## `/8ball`
 Shake the magic 8ball!
 
-Argument: `/8ball [question]`
 
 ## `/feedback`
 Send feedback, but now it just leads to the bots github... for now.
@@ -78,5 +75,16 @@ Argument: `/cook <thing>`
 
 ## `/manifesto`
 Windows 93 Manifesto
+
+## `/claptext`
+Replaces every space in text with a clap emoji 
+
+Argument: `/claptext <text>`
+
+## `/talkingflower`
+> [!WARNING]
+> Spoilers for the game, super mario wonder. Play the game if you haven't already!
+
+Pulls a random talking flower quote from super mario wonder
 
 ## More commands coming soon.
