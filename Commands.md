@@ -85,6 +85,15 @@ Argument: `/claptext <text>`
 > [!WARNING]
 > Spoilers for the game, super mario wonder. Play the game if you haven't already!
 
+
 Pulls a random talking flower quote from super mario wonder
+
+## `/fortune`
+Open a fortune cookie!
+
+## `/format`
+Pretends to "formats" your computer 
+
+Based on this: https://youtube.com/clip/UgkxwG6RtAO6Ivj8ty4l1KI60SPOJ93OcV3x
 
 ## More commands coming soon.
