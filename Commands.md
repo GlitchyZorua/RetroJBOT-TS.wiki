@@ -95,5 +95,10 @@ Open a fortune cookie!
 Pretends to "formats" your computer 
 
 Based on this: https://youtube.com/clip/UgkxwG6RtAO6Ivj8ty4l1KI60SPOJ93OcV3x
+## `/rate`
+rate something
+
+argument: `/rate <thing>`
+
 
 ## More commands coming soon.
