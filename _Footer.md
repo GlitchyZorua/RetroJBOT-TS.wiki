@@ -1,1 +1,1 @@
-Copyleft 🄯 2023
+Copyleft 🄯 2023-2024
