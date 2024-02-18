@@ -100,5 +100,10 @@ rate something
 
 argument: `/rate <thing>`
 
+## `/gayscale`
+uses totally real and complicated code to check how gay a user is.* (*has a 99.99% chance of not being correct...)
+
+argument: `/gayscale <user>`
+
 
 ## More commands coming soon.
