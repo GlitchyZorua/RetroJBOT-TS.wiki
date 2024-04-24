@@ -60,8 +60,10 @@ Picks a random playing card.
 ## `/donut`
 A decade old joke, requested to be brought back from the dead.
 
+
 ## `/69ball`
-ask the funny ball
+
+Faithfully ported from lw82 trollbox bot. Now with extra LINES!
 
 ## `/coinflip`
 flip a coin.
