@@ -50,8 +50,18 @@ Step 7. It will then give you a string of random characters. This is the bots to
 
 ![image](https://github.com/user-attachments/assets/11883021-1793-4663-9661-38077244350f)
 
-
+## Setting up the bot.
 Step 8. 
+
+Click Fork on the main page 
+
+![image](https://github.com/user-attachments/assets/fdedfc41-847d-4204-8f31-41a1c4a857e3)
+
+and Write the name, and description, click Create Fork.
+
+![image](https://github.com/user-attachments/assets/39974c55-cccb-4a8f-8ce2-b25fac1b0f38)
+
+## OR
 
 Open Powershell, Command Prompt or Terminal and type in the following commands:
 
@@ -69,3 +79,21 @@ Then on the top click on "URL" then in the URL Repository box, type in "GlitchyZ
 
 Then click "Clone"
 
+Step 9. Find the Repo via File Explorer or whatever your file manager is called, then Right Click, and then create a new file. Leave the file empty, but change the file type from `.txt` to `.env`
+
+![image](https://github.com/user-attachments/assets/5cec3c50-636b-4f3a-944c-6a260b5efa0e)
+
+Step 10. Open it with Visual Studio Code or whatever you use to view code, type in "`TOKEN=`", then (without any spaces), paste in your token and save.
+
+Step 11. Create another file, name it "`.gitignore`"
+
+Step 12. Paste in the following strings:
+
+```
+
+.env 
+\node_modules
+.vscode/
+\production
+
+```
