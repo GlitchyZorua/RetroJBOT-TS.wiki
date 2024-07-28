@@ -131,6 +131,26 @@ Step 17. Tada! Enjoy your self-hosted bot.
 
 ![image](https://github.com/user-attachments/assets/f7bf200a-9fc5-43c1-8cd1-9683d0734bd8)
 
-You can also run "Quick Load.bat" to Quickly Run the bot without having to click around in the GUI.
 
-### The
+> [!TIP]
+> You can also run "Quick Load.bat" to quickly run the bot without having to click around in the GUI.
+
+
+### The terminal way.
+
+> [!TIP]
+> Quick Load will also work in the terminal too.
+
+Step 18. Type in the following commands in your terminal or whatever:
+
+Build NPM:
+`call npm install`
+
+`call npm run build`
+
+Run Node:
+
+`call npm ci`
+`call npm run build`
+`call npm run start`
+
