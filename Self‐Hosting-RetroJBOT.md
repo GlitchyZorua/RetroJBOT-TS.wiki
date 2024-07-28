@@ -66,7 +66,7 @@ and Write the name, and description, click Create Fork.
 
 ![image](https://github.com/user-attachments/assets/39974c55-cccb-4a8f-8ce2-b25fac1b0f38)
 
-## OR
+OR
 
 Open Powershell, Command Prompt or Terminal and type in the following commands:
 
@@ -103,4 +103,34 @@ Step 12. Paste in the following strings:
 
 ```
 
-This will tell GitHub to not 
+This will tell GitHub to not to Upload these files to the Repository.
+
+# The GUI way of starting up.
+Step 13. Finally, Open start.bat. If you are on linux, open start.sh
+
+> [!DANGER]
+> Do not attempt to run start.bat under wine. It will break things. Don't be dumb.
+
+Step 14. A nice GUI interface should appear. 
+
+From here, you wanna click on First-time Start-Up.
+![image](https://github.com/user-attachments/assets/a6195d42-4efb-49c9-9ee3-bc7875e3f182)
+
+Step 15. When it's done, click on "Menu", then click on "Start RetroJBOT"
+
+![image](https://github.com/user-attachments/assets/5bc82760-a424-49e9-961c-5890c94ee74d)
+
+Step 16. Pick how you want retrojbot to be run.
+
+Loop mode will restart the bot when it crashes.
+You can hold CTRL + C to stop the the process if you need it to.
+
+Halt when Crash will stop the bot when it crashes
+
+Step 17. Tada! Enjoy your self-hosted bot. 
+
+![image](https://github.com/user-attachments/assets/f7bf200a-9fc5-43c1-8cd1-9683d0734bd8)
+
+You can also run "Quick Load.bat" to Quickly Run the bot without having to click around in the GUI.
+
+### The
