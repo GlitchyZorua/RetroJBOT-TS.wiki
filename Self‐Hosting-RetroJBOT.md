@@ -130,7 +130,7 @@ You can hold CTRL + C to stop the the process if you need it to.
 
 Halt when Crash will stop the bot when it crashes
 
-Step 17. Tada! Enjoy your self-hosted bot. 
+Step 17. Ta-da! Enjoy your self-hosted bot. 
 
 ![image](https://github.com/user-attachments/assets/f7bf200a-9fc5-43c1-8cd1-9683d0734bd8)
 
