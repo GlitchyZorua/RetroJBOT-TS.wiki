@@ -144,6 +144,7 @@ Step 17. Tada! Enjoy your self-hosted bot.
 Step 18. Type in the following commands in your terminal or whatever:
 
 Build NPM:
+
 `call npm install`
 
 `call npm run build`
@@ -151,6 +152,8 @@ Build NPM:
 Run Node:
 
 `call npm ci`
+
 `call npm run build`
+
 `call npm run start`
 
