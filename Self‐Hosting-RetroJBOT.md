@@ -22,8 +22,11 @@ First you'll need to install node.js, Visual Studio Code (or really, any code ed
 If you don't have any of these packages installed, You can download them here:
 
 Node.js: https://nodejs.org/en
+
 Visual Studio Code: https://code.visualstudio.com/
+
 git: https://git-scm.com/
+
 GitHub Desktop: https://github.com/apps/desktop
 
 With that all being said, Let's begin.
