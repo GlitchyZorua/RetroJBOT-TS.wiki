@@ -138,10 +138,8 @@ Step 17. Tada! Enjoy your self-hosted bot.
 
 ### The terminal way.
 
-> [!TIP]
-> Quick Load will also work in the terminal too.
-
 Step 18. Type in the following commands in your terminal or whatever:
+
 
 Build NPM:
 
@@ -150,6 +148,10 @@ Build NPM:
 `call npm run build`
 
 Run Node:
+
+> [!TIP]
+> Quick Load will also work in the terminal too.
+
 
 `call npm ci`
 
