@@ -108,7 +108,7 @@ Step 12. Paste in the following strings:
 
 This will tell GitHub to not to Upload these files to the Repository.
 
-# The GUI way of starting up.
+### The GUI way of starting up.
 Step 13. Finally, Open start.bat. If you are on linux, open start.sh
 
 > [!DANGER]
