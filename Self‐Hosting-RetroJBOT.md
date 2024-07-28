@@ -117,6 +117,7 @@ Step 13. Finally, Open start.bat. If you are on linux, open start.sh
 Step 14. A nice GUI interface should appear. 
 
 From here, you wanna click on First-time Start-Up.
+
 ![image](https://github.com/user-attachments/assets/a6195d42-4efb-49c9-9ee3-bc7875e3f182)
 
 Step 15. When it's done, click on "Menu", then click on "Start RetroJBOT"
