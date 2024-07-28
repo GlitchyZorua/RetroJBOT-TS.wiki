@@ -1,5 +1,10 @@
 # Self-Hosting RetroJBOT
 
+
+> [!IMPORTANT]
+> This page is under construction
+
+
 So you wanna self-host RetroJBOT, huh?
 
 Well here is what you got to know before self-hosting the bot.
@@ -8,7 +13,7 @@ Well here is what you got to know before self-hosting the bot.
 - Follow the license. This means you can't make your fork proprietary (not open-source)
 - This also means you can't change/remove the license because it is irreversible.
 - Don't use the name "RetroJBOT" and/or the profile pic in your bot.
-- Put the original link for the bots about command
+- Put the original link for the bot.
 
 With all that being said, let's begin.
 
@@ -50,7 +55,7 @@ Step 7. It will then give you a string of random characters. This is the bots to
 
 ![image](https://github.com/user-attachments/assets/11883021-1793-4663-9661-38077244350f)
 
-## Setting up the bot.
+# (2) Setting up the bot.
 Step 8. 
 
 Click Fork on the main page 
@@ -97,3 +102,5 @@ Step 12. Paste in the following strings:
 \production
 
 ```
+
+This will tell GitHub to not 
