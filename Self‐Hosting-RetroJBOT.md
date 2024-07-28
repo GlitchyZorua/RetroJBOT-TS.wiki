@@ -80,9 +80,11 @@ This will download the source code for the bot.
 If you are using GitHub Desktop...
 
 Click on "File" > "Clone Repository" or Hold CTRL + SHIFT + O
+
 ![image](https://github.com/user-attachments/assets/559c64f1-5f38-44b0-92b0-fc3d658439eb)
 
 Then on the top click on "URL" then in the URL Repository box, type in "GlitchyZorua/RetroJBOT-TS"
+
 ![image](https://github.com/user-attachments/assets/cf1143fd-0076-49d3-acaf-4fd75b76de6b)
 
 Then click "Clone"
