@@ -11,7 +11,7 @@ This happens if...
 - You were banned from RetroJServer. (Breaking the rules)
 - Attempting to throttle or slow the APIs.
 
-# Server Exluded
+# Server Excluded
 
 This punishment will prevent your server from using RetroJBOT entirely. 
 
