@@ -1,1 +1,71 @@
-# Coming Soon
+# Self-Hosting RetroJBOT
+
+So you wanna self-host RetroJBOT, huh?
+
+Well here is what you got to know before self-hosting the bot.
+
+- Please don't claim the bot as "your own"
+- Follow the license. This means you can't make your fork proprietary (not open-source)
+- This also means you can't change/remove the license because it is irreversible.
+- Don't use the name "RetroJBOT" and/or the profile pic in your bot.
+- Put the original link for the bots about command
+
+With all that being said, let's begin.
+
+First you'll need to install node.js, Visual Studio Code (or really, any code editing software), and git, (and/or GitHub Desktop, if you prefer GUI's...)
+
+If you don't have any of these packages installed, You can download them here:
+
+Node.js: https://nodejs.org/en
+Visual Studio Code: https://code.visualstudio.com/
+git: https://git-scm.com/
+GitHub Desktop: https://github.com/apps/desktop
+
+With that all being said, Let's begin.
+
+
+# (1) New Beginnings
+Step 1. Ensure that you are connected to the internet, Login to discord, and click on "New Application"
+
+![image](https://github.com/user-attachments/assets/589e7821-e107-4f85-8b8a-5605e5392cb7)
+
+Step 2. Name it whatever you want and then agree to Discords TOS and stuff, then Click on Create.
+
+![image](https://github.com/user-attachments/assets/91f132ef-165e-4d69-9922-130821a44e99)
+
+Step 3. Edit your bots description, name, etc. Once you done that, Click on Bot.
+
+![image](https://github.com/user-attachments/assets/f1dc4507-e9f9-494c-a6f1-bf13931773d4)
+
+Step 4. If you want your bot to be private, Turn off the switch here. Otherwise leave it alone. Once you do that, Click on Reset Token.
+![image](https://github.com/user-attachments/assets/56719b2b-6732-4a2b-ae85-6628705c64e6)
+
+Step 5. It'll ask you if you want to reset the bots token. Click "Yes, Do it!"
+
+![image](https://github.com/user-attachments/assets/163d02c8-eb91-4e86-ad0d-3b7947595268)
+
+Step 6. Should you have Multi-Factor Authentication, It will ask you for your 6 digit authentication code. Skip this step if you don't have Multi-Factor Authentication, or 2 Factor Authentication. 
+
+Step 7. It will then give you a string of random characters. This is the bots token. Copy it and save it somewhere private for now. Don't share it with anyone else. 
+
+![image](https://github.com/user-attachments/assets/11883021-1793-4663-9661-38077244350f)
+
+
+Step 8. 
+
+Open Powershell, Command Prompt or Terminal and type in the following commands:
+
+`git clone https://github.com/GlitchyZorua/RetroJBOT-TS.git`
+
+This will download the source code for the bot.
+
+If you are using GitHub Desktop...
+
+Click on "File" > "Clone Repository" or Hold CTRL + SHIFT + O
+![image](https://github.com/user-attachments/assets/559c64f1-5f38-44b0-92b0-fc3d658439eb)
+
+Then on the top click on "URL" then in the URL Repository box, type in "GlitchyZorua/RetroJBOT-TS"
+![image](https://github.com/user-attachments/assets/cf1143fd-0076-49d3-acaf-4fd75b76de6b)
+
+Then click "Clone"
+
